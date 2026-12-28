@@ -126,15 +126,8 @@ class PageController extends Controller
 
         $item['badge_class'] = strtolower($item['type']);
 
-        $recent = $entries->take(4)->map(function (array $entry): array {
-            $entry['badge_class'] = strtolower($entry['type']);
-
-            return $entry;
-        })->values()->all();
-
         return view('pages.news-event-detail', [
             'item' => $item,
-            'recent' => $recent,
         ]);
     }
 

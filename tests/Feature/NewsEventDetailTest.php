@@ -20,7 +20,7 @@ class NewsEventDetailTest extends TestCase
             $response->assertSee('Event Date');
             $response->assertSee('Event Time');
             $response->assertSee('Event Location');
-            $response->assertSee('Recent Events & News');
+            $response->assertDontSee('Recent Events & News');
             $response->assertSee('Follow Us On');
             $response->assertSee('Key Highlights');
         }
@@ -36,12 +36,11 @@ class NewsEventDetailTest extends TestCase
         $response->assertSee('09:30 AM - 04:00 PM');
         $response->assertSee('Auditorium, Symbiosis Medical College for Women (SMCW), Lavale, Pune');
         $response->assertSee('Expert talks on emerging viral threats');
-        $response->assertSee('Vaccine Innovation Summit 2026');
         $response->assertSee('news-detail__sidebar', false);
 
         $content = $response->getContent();
 
-        $this->assertSame(4, substr_count($content, 'class="news-detail__recent-item"'));
+        $this->assertStringNotContainsString('class="news-detail__recent-item"', $content);
         $this->assertSame(5, substr_count($content, 'class="news-detail__social-link"'));
     }
 
