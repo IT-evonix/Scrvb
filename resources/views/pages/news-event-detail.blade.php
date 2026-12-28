@@ -94,24 +94,6 @@
                                 </div>
                             </div>
 
-                            <div class="news-detail__card news-detail__recent">
-                                <h2 class="news-detail__card-title">Recent Events &amp; News</h2>
-                                <ul class="news-detail__recent-list">
-                                    @foreach ($recent as $recentItem)
-                                        <li class="news-detail__recent-item">
-                                            <a class="news-detail__recent-link{{ $recentItem['slug'] === $item['slug'] ? ' is-current' : '' }}" href="{{ route('news-events.show', $recentItem['slug']) }}"@if ($recentItem['slug'] === $item['slug']) aria-current="page" @endif>
-                                                <img class="news-detail__recent-img" src="{{ asset('images/'.$recentItem['image']) }}" alt="" width="68" height="48" aria-hidden="true">
-                                                <span class="news-detail__recent-content">
-                                                    <span class="news-detail__recent-badge news-detail__recent-badge--{{ $recentItem['badge_class'] }}">{{ $recentItem['type'] }}</span>
-                                                    <span class="news-detail__recent-title">{{ $recentItem['title'] }}</span>
-                                                    <span class="news-detail__recent-date">{{ $recentItem['date'] }}</span>
-                                                </span>
-                                            </a>
-                                        </li>
-                                    @endforeach
-                                </ul>
-                            </div>
-
                             <div class="news-detail__card news-detail__follow">
                                 <h2 class="news-detail__card-title">Follow Us On</h2>
                                 <div class="news-detail__social">

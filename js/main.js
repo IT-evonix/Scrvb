@@ -730,11 +730,6 @@
             duration: 0.75,
             start: 'top 85%'
         });
-        reveal('.news-detail__recent', '.news-detail__recent', {
-            y: 24,
-            duration: 0.75,
-            start: 'top 88%'
-        });
         reveal('.news-detail__follow', '.news-detail__follow', {
             y: 24,
             duration: 0.75,

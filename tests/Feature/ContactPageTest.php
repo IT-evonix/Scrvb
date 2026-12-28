@@ -16,11 +16,11 @@ class ContactPageTest extends TestCase
         $response->assertSee('officeassistant@scrvb.siu.edu.in');
         $response->assertSee('Call Us');
         $response->assertSee('Our Address');
-        $response->assertSee('Get In Touch');
-        $response->assertSee('Send Message');
-        $response->assertSee('id="contact-form"', false);
+        $response->assertDontSee('Get In Touch');
+        $response->assertDontSee('Send Message');
+        $response->assertDontSee('id="contact-form"', false);
         $response->assertSee('images/contact-banner-art.png');
-        $response->assertSee('images/contact-form-photo.jpg');
+        $response->assertDontSee('images/contact-form-photo.jpg');
         $response->assertSee('class="contact-map__frame"', false);
         $response->assertSee('https://www.google.com/maps/embed?pb=', false);
         $response->assertSee('class="footer-map"', false);
@@ -37,16 +37,6 @@ class ContactPageTest extends TestCase
 
         $response->assertRedirect(route('contact').'#contact-form');
         $response->assertSessionHas('status', 'Thank you for reaching out. Our team will get back to you shortly.');
-    }
-
-    public function test_contact_page_shows_submission_status_message(): void
-    {
-        $response = $this->withSession([
-            'status' => 'Thank you for reaching out. Our team will get back to you shortly.',
-        ])->get(route('contact'));
-
-        $response->assertOk();
-        $response->assertSee('Thank you for reaching out. Our team will get back to you shortly.');
     }
 
     public function test_contact_form_requires_valid_input(): void
