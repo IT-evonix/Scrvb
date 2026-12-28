@@ -10,7 +10,7 @@
             <div class="row">
                 <div class="col-lg-12">
                     <div class="mainbox hero__box">
-                        <h1 class="hero__title">Advancing Research in Vaccines and Biologicals1</h1>
+                        <h1 class="hero__title">Advancing Research in Vaccines and Biologicals</h1>
                         <p class="hero__subtitle">Bridging scientific innovation, bioprocessing and translational research through industry–academia collaboration</p>
                         @include('partials.button', ['label' => 'Explore More', 'variant' => 'red', 'href' => route('about')])
                     </div>
