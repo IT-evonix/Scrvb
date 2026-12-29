@@ -429,7 +429,7 @@ button {
     position: relative;
     height: 612px;
     overflow: hidden;
-    background: #0a4c7a url('../images/hero-bg.png') center center / cover no-repeat;
+    background: #0a4c7a url('../images/hero-bg.webp') center center / cover no-repeat;
 }
 
 .hero__box {
