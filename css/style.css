@@ -246,7 +246,7 @@ button {
    -------------------------------------------------------------------------- */
 
 .topbar {
-    height: 67px;
+    height: 40px;
     background: linear-gradient(90deg, #c4161c 0%, #f42f35 100%);
 }
 
@@ -255,20 +255,20 @@ button {
     align-items: center;
     justify-content: flex-end;
     gap: 16px;
-    height: 67px;
+    height: 40px;
     padding-right: 2px;
 }
 
 .topbar__pill {
     display: inline-flex;
     align-items: center;
-    height: 45px;
-    border-radius: 15px;
+    height: 28px;
+    border-radius: 12px;
     background: linear-gradient(180deg, #fa5056 0%, rgba(245, 55, 62, 0) 100%);
     color: #ffffff;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 400;
-    line-height: 18.75px;
+    line-height: 1.2;
     white-space: nowrap;
     transition: filter .2s ease;
 }
@@ -279,15 +279,15 @@ button {
 }
 
 .topbar__pill--mail {
-    width: 234px;
-    gap: 11px;
-    padding: 0 25px;
+    width: 205px;
+    gap: 9px;
+    padding: 0 20px;
 }
 
 .topbar__pill--phone {
-    width: 200px;
-    gap: 11px;
-    padding: 0 25px;
+    width: 175px;
+    gap: 9px;
+    padding: 0 20px;
 }
 
 .topbar__pill img {
@@ -300,13 +300,13 @@ button {
 }
 
 .topbar__pill--mail img {
-    width: 19px;
-    height: 15px;
+    width: 15px;
+    height: 12px;
 }
 
 .topbar__pill--phone img {
-    width: 17px;
-    height: 17px;
+    width: 14px;
+    height: 14px;
 }
 
 .site-header-wrap {
@@ -314,7 +314,7 @@ button {
 }
 
 .site-header-wrap.is-header-fixed {
-    padding-bottom: var(--site-header-height, 91px);
+    padding-bottom: var(--site-header-height, 75px);
 }
 
 .site-header {
@@ -343,7 +343,7 @@ button {
     align-items: center;
     justify-content: space-between;
     gap: clamp(12px, 2vw, 24px);
-    height: 91px;
+    height: 75px;
 }
 
 .site-logo {
@@ -2946,7 +2946,7 @@ button {
 @media (max-width: 767.98px) {
     .topbar {
         height: auto;
-        padding: 8px 0;
+        padding: 6px 0;
     }
 
     .topbar__inner {
@@ -2957,7 +2957,7 @@ button {
     }
 
     .topbar__pill {
-        height: 34px;
+        height: 30px;
         padding: 0 12px;
         gap: 8px;
         font-size: 13px;
