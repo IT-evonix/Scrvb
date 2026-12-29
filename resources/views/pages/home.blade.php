@@ -107,7 +107,7 @@
         <img class="focus__texture focus__texture--2" src="{{ asset('images/virus-texture-flip.png') }}" alt="" width="609" height="623" aria-hidden="true">
         <img class="focus__texture focus__texture--3" src="{{ asset('images/virus-texture-flip.png') }}" alt="" width="609" height="623" aria-hidden="true">
         <div class="focus__illustration">
-            <img src="{{ asset('images/research-focus.png') }}" alt="Scientific research illustration with a bioreactor, vaccine vial, microscope, DNA helix and protein structures" width="587" height="558">
+            <img src="{{ asset('images/research-focus.webp') }}" alt="Scientific research illustration with a bioreactor, vaccine vial, microscope, DNA helix and protein structures" width="587" height="558">
         </div>
 
         <div class="container">
